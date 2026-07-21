@@ -1,0 +1,20 @@
+# Core Framework
+flask>=2.3.3
+python-dotenv>=1.0.0
+gunicorn>=21.2.0
+requests>=2.31.0
+
+# AI Integration
+openai>=1.14.0
+
+# Monitoring
+prometheus-client>=0.17.1
+
+# Development
+pytest>=7.4.0
+pytest-mock>=3.14.1
+black>=23.7.0
+flake8>=6.1.0
+
+# Documentation
+sphinx>=7.1.2

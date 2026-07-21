@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+
+# Production
+/build
+/dist
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operating System
+.DS_Store
+Thumbs.db
+logs/
+
+# Generated examples (keep generator scripts, ignore outputs)
+templates/example_request.json
+templates/example_curl.sh
+templates/example_python.py
+generated_srs.md
+
+# CLI generated files
+.srs-config.json
+srs_issues.json
+srs_projects.json
+SRS_template.md
+SRS_from_issues.md
